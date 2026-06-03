@@ -29,19 +29,19 @@ It creates:
 The screenshots below were captured during the lab and are stored in the `screenshots/` folder.
 
 ### Screenshot 1: Terraform apply output
-![Terraform apply output](screenshots/Screenshot 2026-06-03 at 9.56.27 AM.png)
+![Terraform apply output](screenshots/screenshot-1.png)
 
 ### Screenshot 2: Azure AD groups in portal
-![Azure AD groups](screenshots/Screenshot 2026-06-03 at 9.56.43 AM.png)
+![Azure AD groups](screenshots/screenshot-2.png)
 
 ### Screenshot 3: Azure AD users in portal
-![Azure AD users](screenshots/Screenshot 2026-06-03 at 9.56.55 AM.png)
+![Azure AD users](screenshots/screenshot-3.png)
 
 ### Screenshot 4: Azure AD group details
-![Azure AD group details](screenshots/Screenshot 2026-06-03 at 9.57.19 AM.png)
+![Azure AD group details](screenshots/screenshot-4.png)
 
 ### Screenshot 5: Azure AD user details
-![Azure AD user details](screenshots/Screenshot 2026-06-03 at 9.58.34 AM.png)
+![Azure AD user details](screenshots/screenshot-5.png)
 
 ## Notes
 - The current implementation stores user passwords in plaintext within Terraform configuration for lab/demo purposes only.
