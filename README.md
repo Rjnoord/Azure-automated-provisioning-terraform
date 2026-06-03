@@ -26,16 +26,22 @@ It creates:
 - Assigning users to groups with `azuread_group_member`
 
 ## Screenshots
-Add screenshot files to the repository and update the paths below.
+The screenshots below were captured during the lab and are stored in the `screenshots/` folder.
 
 ### Screenshot 1: Terraform apply output
-![Terraform apply output](screenshots/terraform-apply.png)
+![Terraform apply output](screenshots/Screenshot 2026-06-03 at 9.56.27 AM.png)
 
 ### Screenshot 2: Azure AD groups in portal
-![Azure AD groups](screenshots/azuread-groups.png)
+![Azure AD groups](screenshots/Screenshot 2026-06-03 at 9.56.43 AM.png)
 
 ### Screenshot 3: Azure AD users in portal
-![Azure AD users](screenshots/azuread-users.png)
+![Azure AD users](screenshots/Screenshot 2026-06-03 at 9.56.55 AM.png)
+
+### Screenshot 4: Azure AD group details
+![Azure AD group details](screenshots/Screenshot 2026-06-03 at 9.57.19 AM.png)
+
+### Screenshot 5: Azure AD user details
+![Azure AD user details](screenshots/Screenshot 2026-06-03 at 9.58.34 AM.png)
 
 ## Notes
 - The current implementation stores user passwords in plaintext within Terraform configuration for lab/demo purposes only.
